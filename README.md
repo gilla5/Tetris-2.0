@@ -6,7 +6,7 @@ Canvas Pages: https://nku.instructure.com/courses/91834/pages/binary-ninjas-team
 
 Code: Tetris-2.0-main/
 
-Tests: Tetris-2.0-main/
+Tests: https://github.com/gilla5/Tetris-2.0/blob/main/Documents/Testing.pdf
 
 Documents: https://docs.google.com/document/d/1PCklmgJrB4IpV4dGsk5fkRtZLhIlJpEANp2NYa1oIuk/edit?tab=t.0
 
