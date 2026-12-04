@@ -4,7 +4,7 @@
 # Project Links
 Canvas Pages: https://nku.instructure.com/courses/91834/pages/binary-ninjas-team-project
 
-Code: Tetris-2.0-main/
+Code: https://github.com/gilla5/Tetris-2.0/tree/main
 
 Tests: https://github.com/gilla5/Tetris-2.0/blob/main/Documents/Testing.pdf
 
