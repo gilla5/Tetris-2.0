@@ -1,6 +1,14 @@
 # Tetris-2.0 - Core Engine & Rules
 ============================
 
+# Project Links
+Canvas Pages: https://nku.instructure.com/courses/91834/pages/binary-ninjas-team-project
+Code: Tetris-2.0-main/
+Tests: Tetris-2.0-main/
+Documents: https://docs.google.com/document/d/1PCklmgJrB4IpV4dGsk5fkRtZLhIlJpEANp2NYa1oIuk/edit?tab=t.0
+Published Website:
+
+
 ## Controls
 
 | Key | Action |
